@@ -128,22 +128,22 @@ async def cube_get_volume() -> GetVolumeResponse | JSONResponse:
 
 
 # ===== DEPRECATED ROUTES BELOW =====
-@router.post("/action/PlayBigKino1/", deprecated=True)
-async def play_big_kino_1():
-    return osc_trigger(settings.osc_big_kino_host, settings.osc_big_kino_port, "/composition/columns/1/connect")
+# @router.post("/action/PlayBigKino1/", deprecated=True)
+# async def play_big_kino_1():
+#     return osc_trigger(settings.osc_big_kino_host, settings.osc_big_kino_port, "/composition/columns/1/connect")
 
-@router.post("/action/PlayBigKino2/", deprecated=True)
-async def play_big_kino_2():
-    return osc_trigger(settings.osc_big_kino_host, settings.osc_big_kino_port, "/composition/columns/2/connect")
+# @router.post("/action/PlayBigKino2/", deprecated=True)
+# async def play_big_kino_2():
+#     return osc_trigger(settings.osc_big_kino_host, settings.osc_big_kino_port, "/composition/columns/2/connect")
 
-@router.post("/action/PlayBigKino3/", deprecated=True)
-async def play_big_kino_3():
-    return osc_trigger(settings.osc_big_kino_host, settings.osc_big_kino_port, "/composition/columns/3/connect")
+# @router.post("/action/PlayBigKino3/", deprecated=True)
+# async def play_big_kino_3():
+#     return osc_trigger(settings.osc_big_kino_host, settings.osc_big_kino_port, "/composition/columns/3/connect")
 
-@router.post("/action/StopBigKino/", deprecated=True)
-async def stop_big_kino():
-    return osc_trigger(settings.osc_big_kino_host, settings.osc_big_kino_port, "/composition/columns/4/connect")
+# @router.post("/action/StopBigKino/", deprecated=True)
+# async def stop_big_kino():
+#     return osc_trigger(settings.osc_big_kino_host, settings.osc_big_kino_port, "/composition/columns/4/connect")
 
-@router.post("/action/SetVolumeBigKino/", deprecated=True)
-async def set_volume_big(body: dict[str, Any]):
-    return osc_set_volume(settings.osc_big_kino_volume_host, settings.osc_big_kino_volume_port, volume_body(body))
+# @router.post("/action/SetVolumeBigKino/", deprecated=True)
+# async def set_volume_big(body: dict[str, Any]):
+#     return osc_set_volume(settings.osc_big_kino_volume_host, settings.osc_big_kino_volume_port, volume_body(body))

@@ -122,22 +122,22 @@ async def movie_get_volume() -> GetVolumeResponse | JSONResponse:
 
 
 # ===== DEPRECATED BELOW =====
-@router.post("/action/PlaySmallKino1/", deprecated=True)
-async def play_small_1():
-    return osc_trigger(settings.osc_book_small_host, settings.osc_book_small_port, "/composition/layers/1/clips/1/connect")
+# @router.post("/action/PlaySmallKino1/", deprecated=True)
+# async def play_small_1():
+#     return osc_trigger(settings.osc_book_small_host, settings.osc_book_small_port, "/composition/layers/1/clips/1/connect")
 
-@router.post("/action/PlaySmallKino2/", deprecated=True)
-async def play_small_2():
-    return osc_trigger(settings.osc_book_small_host, settings.osc_book_small_port, "/composition/layers/1/clips/2/connect")
+# @router.post("/action/PlaySmallKino2/", deprecated=True)
+# async def play_small_2():
+#     return osc_trigger(settings.osc_book_small_host, settings.osc_book_small_port, "/composition/layers/1/clips/2/connect")
 
-@router.post("/action/PlaySmallKino3/", deprecated=True)
-async def play_small_3():
-    return osc_trigger(settings.osc_book_small_host, settings.osc_book_small_port, "/composition/layers/1/clips/3/connect")
+# @router.post("/action/PlaySmallKino3/", deprecated=True)
+# async def play_small_3():
+#     return osc_trigger(settings.osc_book_small_host, settings.osc_book_small_port, "/composition/layers/1/clips/3/connect")
 
-@router.post("/action/StopSmallKino/", deprecated=True)
-async def stop_small():
-    return osc_trigger(settings.osc_book_small_host, settings.osc_book_small_port, "/composition/layers/1/clips/4/connect")
+# @router.post("/action/StopSmallKino/", deprecated=True)
+# async def stop_small():
+#     return osc_trigger(settings.osc_book_small_host, settings.osc_book_small_port, "/composition/layers/1/clips/4/connect")
 
-@router.post("/action/SetVolumeSmallKino/", deprecated=True)
-async def set_volume_small(body: dict[str, Any]):
-    return osc_set_volume(settings.osc_book_small_host, settings.osc_book_small_port, volume_body(body))
+# @router.post("/action/SetVolumeSmallKino/", deprecated=True)
+# async def set_volume_small(body: dict[str, Any]):
+#     return osc_set_volume(settings.osc_book_small_host, settings.osc_book_small_port, volume_body(body))

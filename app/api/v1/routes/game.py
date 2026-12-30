@@ -8,6 +8,6 @@ router = Router(tags=["Game"])
 async def game_start():
     return await broadcast("PlayGame")
 
-@router.post("/action/PlayGame/", deprecated=True)
-async def play_game():
-    return await broadcast("PlayGame")
+# @router.post("/action/PlayGame/", deprecated=True)
+# async def play_game():
+#     return await broadcast("PlayGame")

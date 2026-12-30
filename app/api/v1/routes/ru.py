@@ -14,18 +14,18 @@ router = Router(tags=["RU Map"])
 
 
 
-@router.post("/action/PlayRuMap/", deprecated=True)
-async def play_ru_map():
-    return await broadcast("PlayMap")
+# @router.post("/action/PlayRuMap/", deprecated=True)
+# async def play_ru_map():
+#     return await broadcast("PlayMap")
 
-@router.post("/action/StopRuMap/", deprecated=True)
-async def stop_ru_map():
-    return await broadcast("StopMap")
+# @router.post("/action/StopRuMap/", deprecated=True)
+# async def stop_ru_map():
+#     return await broadcast("StopMap")
 
-@router.post("/action/PlayRuMap1/", deprecated=True)
-async def play_ru_map_1():
-    return await broadcast("PlayMap1")
+# @router.post("/action/PlayRuMap1/", deprecated=True)
+# async def play_ru_map_1():
+#     return await broadcast("PlayMap1")
 
-@router.post("/action/PlayRuMap2/", deprecated=True)
-async def play_ru_map_2():
-    return await broadcast("PlayMap2")
+# @router.post("/action/PlayRuMap2/", deprecated=True)
+# async def play_ru_map_2():
+#     return await broadcast("PlayMap2")

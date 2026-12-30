@@ -20,18 +20,18 @@ async def bata_set_volume(body: dict[str, Any]):
 
 
 
-@router.post("/action/ShowBata1/", deprecated=True)
-async def show_bata_1():
-    return osc_trigger(settings.osc_bata_host, settings.osc_bata_port, "/composition/columns/1/connect")
+# @router.post("/action/ShowBata1/", deprecated=True)
+# async def show_bata_1():
+#     return osc_trigger(settings.osc_bata_host, settings.osc_bata_port, "/composition/columns/1/connect")
 
-@router.post("/action/ShowBata2/", deprecated=True)
-async def show_bata_2():
-    return osc_trigger(settings.osc_bata_host, settings.osc_bata_port, "/composition/columns/2/connect")
+# @router.post("/action/ShowBata2/", deprecated=True)
+# async def show_bata_2():
+#     return osc_trigger(settings.osc_bata_host, settings.osc_bata_port, "/composition/columns/2/connect")
 
-@router.post("/action/StopBata/", deprecated=True)
-async def stop_bata():
-    return osc_trigger(settings.osc_bata_host, settings.osc_bata_port, "/composition/columns/3/connect")
+# @router.post("/action/StopBata/", deprecated=True)
+# async def stop_bata():
+#     return osc_trigger(settings.osc_bata_host, settings.osc_bata_port, "/composition/columns/3/connect")
 
-@router.post("/action/SetVolumeBata/", deprecated=True)
-async def set_volume_bata(body: dict[str, Any]):
-    return osc_set_volume(settings.osc_bata_host, settings.osc_bata_port, volume_body(body))
+# @router.post("/action/SetVolumeBata/", deprecated=True)
+# async def set_volume_bata(body: dict[str, Any]):
+#     return osc_set_volume(settings.osc_bata_host, settings.osc_bata_port, volume_body(body))

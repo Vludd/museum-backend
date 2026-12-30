@@ -123,18 +123,18 @@ async def time_corridor_set_volume(body: SetVolumeRequest) -> SetVolumeResponse 
 
 
 # ===== DEPRECATED BELOW =====
-@router.post("/action/ShowKorVrem1/", deprecated=True)
-async def show_korvrem_1():
-    return osc_trigger(settings.osc_korvrem_host, settings.osc_korvrem_port, "/composition/columns/1/connect")
+# @router.post("/action/ShowKorVrem1/", deprecated=True)
+# async def show_korvrem_1():
+#     return osc_trigger(settings.osc_korvrem_host, settings.osc_korvrem_port, "/composition/columns/1/connect")
 
-@router.post("/action/ShowKorVrem2/", deprecated=True)
-async def show_korvrem_2():
-    return osc_trigger(settings.osc_korvrem_host, settings.osc_korvrem_port, "/composition/columns/2/connect")
+# @router.post("/action/ShowKorVrem2/", deprecated=True)
+# async def show_korvrem_2():
+#     return osc_trigger(settings.osc_korvrem_host, settings.osc_korvrem_port, "/composition/columns/2/connect")
 
-@router.post("/action/StopKorVrem/", deprecated=True)
-async def stop_korvrem():
-    return osc_trigger(settings.osc_korvrem_host, settings.osc_korvrem_port, "/composition/columns/3/connect")
+# @router.post("/action/StopKorVrem/", deprecated=True)
+# async def stop_korvrem():
+#     return osc_trigger(settings.osc_korvrem_host, settings.osc_korvrem_port, "/composition/columns/3/connect")
 
-@router.post("/action/SetVolumeKorVrem/", deprecated=True)
-async def set_volume_korvrem(body: dict[str, Any]):
-    return osc_set_volume(settings.osc_korvrem_host, settings.osc_korvrem_port, volume_body(body))
+# @router.post("/action/SetVolumeKorVrem/", deprecated=True)
+# async def set_volume_korvrem(body: dict[str, Any]):
+#     return osc_set_volume(settings.osc_korvrem_host, settings.osc_korvrem_port, volume_body(body))

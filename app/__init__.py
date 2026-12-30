@@ -10,6 +10,7 @@ from app.data import state
 
 from app.api import router as api_router
 from app.api.v1.websocket import router as websocket_router
+from app.legacy import router as legacy_router
 from app.logger import logger
 
 _background_task: asyncio.Task | None = None
@@ -45,11 +46,17 @@ app = FastAPI(
 )
 
 app.include_router(api_router, prefix="/api")
+app.include_router(legacy_router)
 app.include_router(websocket_router)
 
 @app.middleware("http")
 async def api_key_middleware(request: Request, call_next):
-    if settings.api_key and request.url.path not in {"/health", "/openapi.json", "/docs", "/redoc"}:
+    # The original MuseumAdmin tablet cannot attach x-api-key. Keep the
+    # unversioned /action/* compatibility API reachable like the old Node-RED
+    # service. Restrict these routes to the trusted equipment network/firewall.
+    is_legacy_request = request.url.path.startswith("/action/")
+    public_paths = {"/health", "/openapi.json", "/docs", "/redoc"}
+    if settings.api_key and not is_legacy_request and request.url.path not in public_paths:
         if request.headers.get("x-api-key") != settings.api_key:
             return JSONResponse(status_code=401, content={"detail": "Invalid or missing API key"})
     return await call_next(request)

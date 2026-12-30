@@ -19,7 +19,7 @@ class Settings:
 
     mysql_host: str = os.getenv("MYSQL_HOST", "127.0.0.1")
     mysql_port: int = _int("MYSQL_PORT", 3306)
-    mysql_database: str = os.getenv("MYSQL_DATABASE", "db")
+    mysql_database: str = os.getenv("MYSQL_DATABASE", "museum")
     mysql_user: str = os.getenv("MYSQL_USER", "")
     mysql_password: str = os.getenv("MYSQL_PASSWORD", "")
     mysql_connect_timeout: int = _int("MYSQL_CONNECT_TIMEOUT", 5)

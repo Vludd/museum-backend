@@ -4,9 +4,9 @@ from app.data import state
 
 router = Router(tags=["Devices"])
 
-@router.get("/devices/", name="Get Devices")
-async def devices_status():
-    return {"data": state.devices_status}
+# @router.get("/devices/", name="Get Devices")
+# async def devices_status():
+#     return {"data": state.devices_status}
 
 
 # @router.get("/action/getDevices/", name="Get Devices", deprecated=True)

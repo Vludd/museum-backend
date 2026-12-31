@@ -25,8 +25,8 @@ from app.utils import osc_trigger, osc_set_volume, volume_body
 router = Router(tags=["Cube"])
 
 @router.post(
-    "/cube/action/Start/",
-    description="Select Cube state: column 1 is Idle; columns 2-4 start their compositions.",
+    "/cube/action/Start",
+    description="Select Cube state: column 1 is Idle; columns 2-5 start their compositions.",
     response_model=StartResponse,
     responses={502: {"model": StartResponse}},
 )

@@ -19,7 +19,7 @@ from app.utils import osc_trigger, osc_set_volume, volume_body
 router = Router(tags=["Time Corridor"])
 
 @router.post(
-    "/timeCorridor/action/Start/",
+    "/timeCorridor/action/Start",
     description="Select Time Corridor state: column 3 is Idle state. Columns 1-2 start column of compositions.",
     response_model=StartResponse,
     responses={502: {"model": StartResponse}},

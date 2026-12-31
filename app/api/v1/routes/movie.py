@@ -20,7 +20,7 @@ from app.api.v1.models.movie import (
 router = Router(tags=["Movie"])
 
 @router.post(
-    "/movie/action/Start/",
+    "/movie/action/Start",
     description="Select Movie state: clip 4 is Idle; clips 1-3 start clips of composition.",
     response_model=StartResponse,
     responses={502: {"model": StartResponse}},

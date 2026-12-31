@@ -6,7 +6,7 @@ class SetVolumeRequest(BaseModel):
 class StartRequest(BaseModel):
     column: int = Field(
         ge=1,
-        le=4,
+        le=5,
         description="Column 1 = Idle; columns 2-5 = corresponding compositions.",
     )
 
